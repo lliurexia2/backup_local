@@ -1,0 +1,80 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@9.2.0
+2 info using node@v18.19.1
+3 timing npm:load:whichnode Completed in 0ms
+4 timing config:load:defaults Completed in 1ms
+5 timing config:load:file:/usr/share/nodejs/npm/npmrc Completed in 1ms
+6 timing config:load:builtin Completed in 2ms
+7 timing config:load:cli Completed in 1ms
+8 timing config:load:env Completed in 0ms
+9 timing config:load:project Completed in 1ms
+10 timing config:load:file:/home/flowise/.npmrc Completed in 0ms
+11 timing config:load:user Completed in 0ms
+12 timing config:load:file:/etc/npmrc Completed in 0ms
+13 timing config:load:global Completed in 0ms
+14 timing config:load:setEnvs Completed in 1ms
+15 timing config:load Completed in 6ms
+16 timing npm:load:configload Completed in 6ms
+17 timing npm:load:mkdirpcache Completed in 0ms
+18 timing npm:load:mkdirplogs Completed in 0ms
+19 verbose title npm uninstall flowise
+20 verbose argv "uninstall" "--global" "flowise"
+21 timing npm:load:setTitle Completed in 1ms
+22 timing config:load:flatten Completed in 2ms
+23 timing npm:load:display Completed in 2ms
+24 verbose logfile logs-max:10 dir:/home/flowise/.npm/_logs/2025-09-15T08_59_43_762Z-
+25 verbose logfile /home/flowise/.npm/_logs/2025-09-15T08_59_43_762Z-debug-0.log
+26 timing npm:load:logFile Completed in 5ms
+27 timing npm:load:timers Completed in 0ms
+28 timing npm:load:configScope Completed in 0ms
+29 timing npm:load Completed in 14ms
+30 timing config:load:flatten Completed in 1ms
+31 timing arborist:ctor Completed in 0ms
+32 silly logfile done cleaning log files
+33 timing idealTree:init Completed in 4ms
+34 timing idealTree:userRequests Completed in 0ms
+35 silly idealTree buildDeps
+36 timing idealTree:#root Completed in 0ms
+37 timing idealTree:buildDeps Completed in 1ms
+38 timing idealTree:fixDepFlags Completed in 0ms
+39 timing idealTree Completed in 5ms
+40 timing reify:loadTrees Completed in 1411ms
+41 timing reify:diffTrees Completed in 10ms
+42 silly reify mark retired [ '/usr/local/lib/node_modules/flowise', '/usr/local/bin/flowise' ]
+43 silly reify moves {
+43 silly reify   '/usr/local/lib/node_modules/flowise': '/usr/local/lib/node_modules/.flowise-dJA6YDOk',
+43 silly reify   '/usr/local/bin/flowise': '/usr/local/bin/.flowise-Q3ca3Kna'
+43 silly reify }
+44 timing reify:rollback:retireShallow Completed in 1ms
+45 timing command:uninstall Completed in 1432ms
+46 verbose stack Error: EACCES: permission denied, rename '/usr/local/lib/node_modules/flowise' -> '/usr/local/lib/node_modules/.flowise-dJA6YDOk'
+47 verbose cwd /home/flowise/flowise
+48 verbose Linux 6.14.0-24-generic
+49 verbose node v18.19.1
+50 verbose npm  v9.2.0
+51 error code EACCES
+52 error syscall rename
+53 error path /usr/local/lib/node_modules/flowise
+54 error dest /usr/local/lib/node_modules/.flowise-dJA6YDOk
+55 error errno -13
+56 error [Error: EACCES: permission denied, rename '/usr/local/lib/node_modules/flowise' -> '/usr/local/lib/node_modules/.flowise-dJA6YDOk'] {
+56 error   errno: -13,
+56 error   code: 'EACCES',
+56 error   syscall: 'rename',
+56 error   path: '/usr/local/lib/node_modules/flowise',
+56 error   dest: '/usr/local/lib/node_modules/.flowise-dJA6YDOk'
+56 error }
+57 error
+57 error The operation was rejected by your operating system.
+57 error It is likely you do not have the permissions to access this file as the current user
+57 error
+57 error If you believe this might be a permissions issue, please double-check the
+57 error permissions of the file and its containing directories, or try running
+57 error the command again as root/Administrator.
+58 verbose exit -13
+59 timing npm Completed in 1455ms
+60 verbose unfinished npm timer reify 1757926783785
+61 verbose unfinished npm timer reify:retireShallow 1757926785210
+62 verbose code -13
+63 error A complete log of this run can be found in:
+63 error     /home/flowise/.npm/_logs/2025-09-15T08_59_43_762Z-debug-0.log
