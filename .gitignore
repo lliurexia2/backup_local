@@ -1,0 +1,43 @@
+# ─── Node.js ──────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── Logs ─────────────────────────────────
+logs
+*.log
+*.log.*
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# ─── Environment ──────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ─── Cache / Build ────────────────────────
+.cache/
+dist/
+build/
+coverage/
+.tmp/
+temp/
+
+# ─── Puppeteer ────────────────────────────
+.cache/puppeteer/
+
+# ─── OS / Editor ──────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ─── Flowise specific ─────────────────────
+data/
+database.sqlite*
+uploads/
+sessions/
+
